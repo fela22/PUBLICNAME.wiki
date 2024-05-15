@@ -1,5 +1,3 @@
-Welcome to the PUBLICNAME wiki!
-
 Welcome to the project-group09 wiki!
 
 Group 9 Phase IIb.pdf:
